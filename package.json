@@ -1,0 +1,14 @@
+{
+  "name": "sso-sumut-client",
+  "version": "1.0.0",
+  "description": "Client library for SSO SUMUT authentication",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test-client.js"
+  },
+  "author": "BPS Sumut",
+  "license": "ISC",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0"
+  }
+}
